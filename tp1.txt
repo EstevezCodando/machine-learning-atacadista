@@ -1,0 +1,10 @@
+1. Desenvolver modelos usando Árvores de Decisão
+
+carregar corretamente o dataset e aplicou todas as transformações solicitadas (remoção de colunas e dados ausentes, aplicação de LabelEncoder, e divisão em treino-teste com proporção 80-20).
+
+aplicar corretamente o modelo de árvore de decisão com os parâmetros default e apresentou as métricas pedidas: matriz de confusão, TN, TP, FN, FP, acurácia, precision, recall e F1-score?
+
+
+experimentar duas novas profundidades na execução de sua árvore de decisão e apresentou conclusões sobre o impacto dessas alterações em sua árvore, a partir das novas métricas alcançadas?
+
+presentar corretamente as visualizações da árvore original e das duas novas árvores testadas, conforme solicitado?
